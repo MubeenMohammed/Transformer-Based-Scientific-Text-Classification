@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data (do not commit datasets)
+data/raw/
+data/processed/
+*.zip
+*.tar.gz
+
+# Outputs
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
